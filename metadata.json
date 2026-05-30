@@ -1,0 +1,6 @@
+{
+  "name": "Casino & Betting Platform",
+  "description": "A live simulated casino gaming software equipped with a deposit & withdrawal queue, admin approval interface, fast crash game, interactive slots, and lottery system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

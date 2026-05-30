@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-cyber-bg: #032219;
+  --color-cyber-card: #053b2c;
+  --color-cyber-card-dark: #021a13;
+  --color-cyber-teal: #0bd192;
+  
+  --color-gold-50: #fefcf3;
+  --color-gold-100: #fdf6db;
+  --color-gold-200: #faebad;
+  --color-gold-300: #fde047;
+  --color-gold-400: #facc15;
+  --color-gold-500: #fcc111;
+  --color-gold-600: #d9a00b;
+  --color-gold-700: #b27b07;
+  --color-gold-800: #8c5d07;
+  --color-gold-900: #714a07;
+  --color-gold-950: #422902;
+
+  --color-charcoal-50: #f6f6f7;
+  --color-charcoal-100: #eef0f1;
+  --color-charcoal-200: #dadddf;
+  --color-charcoal-300: #bac0c4;
+  --color-charcoal-400: #939ca3;
+  --color-charcoal-500: #737f88;
+  --color-charcoal-600: #5c666f;
+  --color-charcoal-700: #4c535a;
+  --color-charcoal-800: #23272a;
+  --color-charcoal-900: #1b1d20;
+  --color-charcoal-940: #14161B;
+  --color-charcoal-950: #0A0B0D;
+}
+
+/* Custom scrollbar matching High Density */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0B0D;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Custom glowing effects */
+.glow-gold {
+  box-shadow: 0 0 15px rgba(230, 161, 32, 0.08);
+}
+
+.glow-gold-strong {
+  box-shadow: 0 0 25px rgba(230, 161, 32, 0.25);
+}
+
+.glow-red {
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.15);
+}
+
+.glow-green {
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.15);
+}
+
+.glow-white {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+}
